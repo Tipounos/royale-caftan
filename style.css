@@ -8,18 +8,18 @@
 :root {
   /* Couleurs — thème sombre */
   --color-ink: #000000;
-  --color-ink-light: #0d0d0d;
-  --color-cream: #050505;
-  --color-cream-dark: #000000;
-  --color-surface: #121212;
-  --color-text: #ffffff;
-  --color-text-muted: #c9c9c9;
-  --color-gold: #d4af37;
-  --color-gold-dark: #a8861f;
-  --color-gold-light: #f0d98a;
-  --color-burgundy: #d4af37;
+  --color-ink-light: #1c1b19;
+  --color-cream: #ffffff;
+  --color-cream-dark: #f4f3ee;
+  --color-surface: #ffffff;
+  --color-text: #141414;
+  --color-text-muted: #66635d;
+  --color-gold: #141414;
+  --color-gold-dark: #3a3935;
+  --color-gold-light: #141414;
+  --color-burgundy: #141414;
   --color-white: #ffffff;
-  --color-border: rgba(255, 255, 255, 0.14);
+  --color-border: rgba(20,20,20,.14);
 
   /* Typographie */
   --font-display: 'Cormorant Garamond', Georgia, serif;
@@ -1293,3 +1293,35 @@ input:focus-visible {
 .review-card__text.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 .review-card__more { margin-top: var(--space-sm); padding: 0.25rem 0; background: none; border: 0; border-bottom: 1px solid currentColor; color: var(--color-gold); font: inherit; font-size: var(--fs-small); cursor: pointer; }
 .review-card__more[hidden] { display: none; }
+
+/* ===== DA Royale Caftan : blanc, ivoire, noir ===== */
+.site-header { background: rgba(255,255,255,.94); border-bottom: 1px solid var(--color-border); }
+.burger__bar { background: var(--color-text); }
+.logo { align-items: center; }
+.logo__sub { color: var(--color-text); }
+.btn--gold { background: #141414; border-color: #141414; color: #fff; }
+.btn--gold:hover { background: #3a3935; color: #fff; }
+.btn--outline { border-color: #141414; color: #141414; }
+.btn--outline:hover { background: #141414; color: #fff; }
+
+/* Hero : reste sombre sur la photo, texte et bouton clairs */
+.hero__overlay { background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.65)); }
+.hero .eyebrow, .type { color: #faed8a }
+.hero .btn--gold { background: #f4f3ee; border-color: #f4f3ee; color: #141414; }
+
+.carousel__arrow, .ig-card__play, .gallery__arrow { background: rgba(255,255,255,.94); border: 1px solid var(--color-border); }
+.carousel__arrow svg { stroke: #141414; }
+.carousel__arrow:hover { background: #f4f3ee; }
+.gallery__arrow svg { fill: #141414; }
+.gallery__slide img { background: #f4f3ee; }
+.card__image, .approach__media { background: #e9e7e0; }
+.card, .review-card { box-shadow: 0 10px 30px rgba(20,20,20,.07); }
+.review-card__avatar { background: #f4f3ee; color: #141414; border: 1px solid var(--color-border); }
+
+/* Contact et footer en ivoire */
+.contact, .site-footer { background: #f4f3ee; }
+.section__title--on-dark, .site-footer__brand .logo__main { color: #141414; }
+.contact__text, .contact__infos, .site-footer { color: #66635d; }
+.site-footer { border-top: 1px solid var(--color-border); }
+.site-footer__socials a { border-color: var(--color-border); }
+.site-footer__socials a:hover { background: #141414; color: #fff; fill: #fff; }
