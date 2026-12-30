@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demander un devis — Negafa Royal Chaimae</title>
+<meta name="description" content="Demandez votre devis à Negafa Royal Chaimae : négafa, robes de mariée, caftans et takchitas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="devis.css">
+</head>
+<body>
+
+<!-- Icônes réutilisables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.9 1.11 1.15 1.77.25.64.42 1.37.47 2.43.05 1.06.06 1.42.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.77 4.9 4.9 0 0 1-1.77 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.42.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.7 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.15-1.77A4.9 4.9 0 0 1 5.45.53C6.09.28 6.82.11 7.88.06 8.94.01 9.3 0 12 0zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></symbol>
+</svg>
+
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="header__inner">
+    <a href="index.html#accueil" class="logo" aria-label="Negafa Royal Chaimae, retour à l'accueil">
+      <span class="logo__main">Negafa Royal</span>
+      <span class="logo__sub">Chaimae</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="main-nav__list">
+        <li><a href="index.html#accueil" class="main-nav__link">Accueil</a></li>
+        <li><a href="index.html#collections" class="main-nav__link">Collections</a></li>
+        <li><a href="index.html#approche" class="main-nav__link">Notre approche</a></li>
+        <li><a href="index.html#galerie" class="main-nav__link">Galerie</a></li>
+        <li><a href="index.html#contact" class="main-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a href="devis.html" class="btn btn--outline btn--small header__cta" aria-current="page">Réserver</a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span class="burger__bar"></span><span class="burger__bar"></span><span class="burger__bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="section devis__section">
+    <h1 class="section__title">Demander un devis</h1>
+    <p class="devis__intro">Parlez-nous de votre projet : nous revenons vers vous avec une proposition sur mesure.</p>
+    <div class="devis__form-wrapper">
+      <img class="devis__image" src="assets/images/approche.webp" alt="Tenue Negafa Royal Chaimae">
+      <!-- À CONFIGURER : remplace VOTRE_ID par ton identifiant Formspree -->
+      <form class="devis" action="https://formspree.io/f/VOTRE_ID" method="POST">
+      <p class="devis__required-note">Les champs marqués d’un * sont obligatoires.</p>
+      <label class="devis__field" for="nom"><span class="devis__label"><span>Votre nom</span> <span aria-hidden="true">*</span></span><input type='text' name='nom' id='nom' autocomplete='name' required></label>
+
+      <label class="devis__field" for="type"><span class="devis__label"><span>Type d’événement</span> <span aria-hidden="true">*</span></span><select name='type' id='type' required><option value="" selected disabled>Choisir un type</option><option value="Mariage">Mariage</option><option value="Henné">Henné</option><option value="Fiançailles">Fiançailles</option><option value="Autre">Autre</option></select></label>
+
+      <label class="devis__field" for="prestation"><span class="devis__label"><span>Prestation souhaitée</span> <span aria-hidden="true">*</span></span><select name='prestation' id='prestation' required><option value="" selected>Choisir</option><option value="Négafa">Négafa</option><option value="Robe de mariée">Robe de mariée</option><option value="Caftan / takchita">Caftan / takchita</option><option value="Accessoires">Accessoires</option><option value="Plusieurs prestations">Plusieurs prestations</option></select></label>
+
+      <div class="devis__row">
+      <label class="devis__field" for="date"><span class="devis__label"><span>Date de l’événement</span> <span aria-hidden="true">*</span></span><input type='date' name='date' id='date' required></label>
+
+      <label class="devis__field" for="lieu"><span class="devis__label"><span>Lieu</span> <span aria-hidden="true">*</span></span><input type='text' name='lieu' id='lieu' required placeholder="Ville ou salle"></label>
+
+      </div>
+      <label class="devis__field" for="telephone"><span class="devis__label"><span>Téléphone</span> <span aria-hidden="true">*</span></span><input type='tel' name='telephone' id='telephone' autocomplete='tel' placeholder='06 12 34 56 78' dir='ltr' required></label>
+
+      <label class="devis__field" for="description"><span class="devis__label"><span>Description du projet</span></span><textarea name='description' id='description' rows='5' placeholder="Couleurs, nombre de tenues, envies particulières…"></textarea></label>
+
+      <label class="devis__consent" for="consent"><input type="checkbox" name="consent" id="consent" required>
+        <span>J’accepte que mes informations soient utilisées pour répondre à ma demande. *</span></label>
+      <button type="submit" class="btn btn--gold devis__submit">Envoyer ma demande</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="logo__main">Negafa Royal</span>
+      <span class="logo__sub">Chaimae</span>
+    </div>
+    <p class="site-footer__tagline">Des tenues d'exception pour le plus beau jour de votre vie</p>
+    <div class="site-footer__socials">
+      <a href="https://www.instagram.com/negafa_royal_chaimae" target="_blank" rel="noopener noreferrer" aria-label="Instagram Negafa Royal Chaimae"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg></a>
+    </div>
+    <p class="site-footer__copy">© <span id="current-year">2026</span> Negafa Royal Chaimae. <span>Tous droits réservés.</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
