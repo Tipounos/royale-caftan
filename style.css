@@ -4,6 +4,10 @@
    Toutes les couleurs, polices et espacements passent par les variables
    ci-dessous : modifie uniquement ces valeurs pour changer le style global.
    ========================================================================== */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('assets/fonts/Satoshi-Variable.woff2');
+}
 
 :root {
   /* Couleurs — thème sombre */
@@ -22,7 +26,7 @@
   --color-border: rgba(20,20,20,.14);
 
   /* Typographie */
-  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Satoshi','Cormorant Garamond', Georgia, serif;
   --font-body: 'Poppins', 'Segoe UI', sans-serif;
   --font-display-ar: 'Aref Ruqaa', serif;
   --font-body-ar: 'Tajawal', sans-serif;
@@ -444,7 +448,6 @@ input:focus-visible {
   font-family: var(--font-display);
   font-size: var(--fs-h1);
   font-weight: 500;
-  font-style: italic;
   line-height: 1.15;
   margin-block: var(--space-sm) var(--space-md);
   text-wrap: balance;
